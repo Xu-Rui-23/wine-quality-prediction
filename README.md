@@ -4,6 +4,8 @@ A machine learning web app that predicts a wine's quality score (0–10) from it
 
 Wineries usually rely on expert tasting panels to grade their wines, which is slow, costly and subjective. This app gives producers a quick quality estimate for a batch from its lab measurements (acidity, sugar, alcohol and so on), and shows which chemical properties matter most for quality.
 
+**🚀 Live app:** [wine-quality-prediction.streamlit.app](https://wine-quality-prediction-ewdjbyuascpktazxshz35s.streamlit.app/)
+
 **Built by:** Gan Xu Rui, Diploma in Applied Artificial Intelligence, Temasek Polytechnic
 
 ## Features
